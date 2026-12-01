@@ -342,7 +342,7 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 ---
 
-## ​R16: Hyperbolic Coordinate Mapping in Aerodynamic Lift Calculations | [Deliverables](https://payhip.com/b/dQsiH)
+## R16: Hyperbolic Coordinate Mapping in Aerodynamic Lift Calculations | [Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video 440rXnBqtUA](https://img.youtube.com/vi/440rXnBqtUA/maxresdefault.jpg)](https://www.youtube.com/watch?v=440rXnBqtUA) 
 
@@ -357,6 +357,22 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 #### Clip 1: Choosing the Right Grid: From Cartesian Mesh to Spectral Harmonics | [Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video IEaa-qZz9NI](https://img.youtube.com/vi/IEaa-qZz9NI/maxresdefault.jpg)](https://www.youtube.com/watch?v=IEaa-qZz9NI)
+
+#### Clip 2: Right Coordinates, Zero Wasted Math: From Vortex Rings to Equivariant AI | [Deliverables](https://payhip.com/b/dQsiH)
+
+[![YouTube Video QJAlRz6OOLc](https://img.youtube.com/vi/QJAlRz6OOLc/maxresdefault.jpg)](https://www.youtube.com/watch?v=QJAlRz6OOLc)
+
+#### Clip 3: Physical Space vs. Fourier Spectral Space | [Deliverables](https://payhip.com/b/dQsiH)
+
+[![YouTube Video Dbxmqm8hoEo](https://img.youtube.com/vi/Dbxmqm8hoEo/maxresdefault.jpg)](https://www.youtube.com/watch?v=Dbxmqm8hoEo)
+
+#### Clip 4: How 2D Turbulence Simplifies in Spectral Space  | [Deliverables](https://payhip.com/b/dQsiH)
+[![YouTube Video JuMydeoUj_E](https://img.youtube.com/vi/JuMydeoUj_E/maxresdefault.jpg)](https://www.youtube.com/watch?v=JuMydeoUj_E)
+
+#### Clip 5: 2D Spectral Denoising: Why Frequency Filtering Beats Spatial Averaging | 
+
+[![YouTube Video 3h4A3qfToPI](https://img.youtube.com/vi/3h4A3qfToPI/maxresdefault.jpg)](https://www.youtube.com/watch?v=3h4A3qfToPI)
+
 
 ---
 
