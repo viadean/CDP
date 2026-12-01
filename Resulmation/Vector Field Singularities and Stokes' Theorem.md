@@ -369,9 +369,13 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 #### Clip 4: How 2D Turbulence Simplifies in Spectral Space  | [Deliverables](https://payhip.com/b/dQsiH)
 [![YouTube Video JuMydeoUj_E](https://img.youtube.com/vi/JuMydeoUj_E/maxresdefault.jpg)](https://www.youtube.com/watch?v=JuMydeoUj_E)
 
-#### Clip 5: 2D Spectral Denoising: Why Frequency Filtering Beats Spatial Averaging | 
+#### Clip 5: 2D Spectral Denoising: Why Frequency Filtering Beats Spatial Averaging | [Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video 3h4A3qfToPI](https://img.youtube.com/vi/3h4A3qfToPI/maxresdefault.jpg)](https://www.youtube.com/watch?v=3h4A3qfToPI)
+
+#### Clip 6: How Fourier Neural Operators Predict Fluid Dynamics 10,000× Faster | [Deliverables](https://payhip.com/b/dQsiH)
+
+[![YouTube Video UF8Fl-zkfFA](https://img.youtube.com/vi/UF8Fl-zkfFA/maxresdefault.jpg)](https://www.youtube.com/watch?v=UF8Fl-zkfFA)
 
 
 ---
