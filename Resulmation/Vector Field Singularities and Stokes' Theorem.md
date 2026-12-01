@@ -342,19 +342,19 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 ---
 
-## :clapper:R16: Hyperbolic Coordinate Mapping in Aerodynamic Lift Calculations | [Deliverables](https://payhip.com/b/dQsiH)
+## ​R16: Hyperbolic Coordinate Mapping in Aerodynamic Lift Calculations | [Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video 440rXnBqtUA](https://img.youtube.com/vi/440rXnBqtUA/maxresdefault.jpg)](https://www.youtube.com/watch?v=440rXnBqtUA) 
 
 ---
 
-### :clapper:Podcast: The Mathematical Trick That Unlocked Modern Aerodynamics: How Coordinate Transformations Solved the Bottleneck of Flight | [Deliverables](https://payhip.com/b/dQsiH)
+### Podcast: The Mathematical Trick That Unlocked Modern Aerodynamics: How Coordinate Transformations Solved the Bottleneck of Flight | [Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video 8jLk63KfrOg](https://img.youtube.com/vi/8jLk63KfrOg/maxresdefault.jpg)](https://www.youtube.com/watch?v=8jLk63KfrOg)
 
 ---
 
-#### :clapper:Clip 1: Choosing the Right Grid: From Cartesian Mesh to Spectral Harmonics | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 1: Choosing the Right Grid: From Cartesian Mesh to Spectral Harmonics | [Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video IEaa-qZz9NI](https://img.youtube.com/vi/IEaa-qZz9NI/maxresdefault.jpg)](https://www.youtube.com/watch?v=IEaa-qZz9NI)
 
