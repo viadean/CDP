@@ -377,6 +377,14 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 [![YouTube Video UF8Fl-zkfFA](https://img.youtube.com/vi/UF8Fl-zkfFA/maxresdefault.jpg)](https://www.youtube.com/watch?v=UF8Fl-zkfFA)
 
+#### Clip 7: SE(3) Screw Coordinates vs. Coupled Trigonometry | [Deliverables](https://payhip.com/b/dQsiH)
+
+[![YouTube Video US-sDN956k4](https://img.youtube.com/vi/US-sDN956k4/maxresdefault.jpg)](https://www.youtube.com/watch?v=US-sDN956k4)
+
+#### Clip 8: Unfolding Walking Dynamics with Koopman Theory | [Deliverables](https://payhip.com/b/dQsiH)
+
+[![YouTube Video YdTe1uOlHqs](https://img.youtube.com/vi/YdTe1uOlHqs/maxresdefault.jpg)](https://www.youtube.com/watch?v=YdTe1uOlHqs)
+
 
 ---
 
