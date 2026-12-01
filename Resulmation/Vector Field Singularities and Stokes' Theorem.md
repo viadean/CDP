@@ -385,6 +385,30 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 [![YouTube Video YdTe1uOlHqs](https://img.youtube.com/vi/YdTe1uOlHqs/maxresdefault.jpg)](https://www.youtube.com/watch?v=YdTe1uOlHqs)
 
+#### Clip 9: SE(3) Geodesic vs. Cartesian Reach | [Deliverables](https://payhip.com/b/dQsiH)
+
+[![YouTube Video -ZkJmUaTBmo](https://img.youtube.com/vi/-ZkJmUaTBmo/maxresdefault.jpg)](https://www.youtube.com/watch?v=-ZkJmUaTBmo)
+
+#### Clip 10: Why Protein Folding Needs Internal Geometry | [Deliverables](https://payhip.com/b/dQsiH)
+
+[![YouTube Video aDy2BmvjjOY](https://img.youtube.com/vi/aDy2BmvjjOY/maxresdefault.jpg)](https://www.youtube.com/watch?v=aDy2BmvjjOY)
+
+#### Clip 11: Why Proteins Fold Fast And How Symmetry Keeps Forces True | [Deliverables](https://payhip.com/b/dQsiH)
+
+[![YouTube Video ingLSnjiqAE](https://img.youtube.com/vi/ingLSnjiqAE/maxresdefault.jpg)](https://www.youtube.com/watch?v=ingLSnjiqAE)
+
+#### Clip 12: Why Coordinate Shifts Unlock Quantum Simulations | [Deliverables](https://payhip.com/b/dQsiH)
+
+[![YouTube Video Sg2LwEnaBDk](https://img.youtube.com/vi/Sg2LwEnaBDk/maxresdefault.jpg)](https://www.youtube.com/watch?v=Sg2LwEnaBDk)
+
+#### Clip 13: Why Geometry Matters for Spatial Neural Networks | [Deliverables](https://payhip.com/b/dQsiH)
+
+[![YouTube Video kAM_sNzUhdU](https://img.youtube.com/vi/kAM_sNzUhdU/maxresdefault.jpg)](https://www.youtube.com/watch?v=kAM_sNzUhdU)
+
+#### Clip 14: From Irregular Networks to Emergent Motion | [Deliverables](https://payhip.com/b/dQsiH)
+
+[![YouTube Video RnCP7sHZz_k](https://img.youtube.com/vi/RnCP7sHZz_k/maxresdefault.jpg)](https://www.youtube.com/watch?v=RnCP7sHZz_k)
+
 
 ---
 
