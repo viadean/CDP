@@ -308,9 +308,29 @@ Deliverables: https://payhip.com/b/imqGg
 
 ## R15: Hyperbolic Coordinate Transformations in Microstrip Antenna Design
 
-Primary Focus: Solves electromagnetic challenges
+Deliverables: https://payhip.com/b/HCzF1
 
 [![YouTube Video 1nOoUy0ydso](https://img.youtube.com/vi/1nOoUy0ydso/maxresdefault.jpg)](https://www.youtube.com/watch?v=1nOoUy0ydso)
+
+### Podcast: Why Your Smartphone's Antenna Needed Hyperbolic Geometry to Work: Lessons from Electromagnetic Design
+
+[![YouTube Video pph12mf_FK4](https://img.youtube.com/vi/pph12mf_FK4/maxresdefault.jpg)](https://www.youtube.com/watch?v=pph12mf_FK4)
+
+### Clip 1: Conformal Wave Propagation & Mathieu Functions
+
+[![YouTube Video rTYgbIb6gEc](https://img.youtube.com/vi/rTYgbIb6gEc/maxresdefault.jpg)](https://www.youtube.com/watch?v=rTYgbIb6gEc)
+
+### Clip 2: Inglis–Williams Stress Concentration & Plastic Yield
+
+[![YouTube Video lHd6tLVU-TY](https://img.youtube.com/vi/lHd6tLVU-TY/maxresdefault.jpg)](https://www.youtube.com/watch?v=lHd6tLVU-TY)
+
+### Clip 3: Why Thick Plates Shrink the Plastic Zone
+
+[![YouTube Video eHU-HUOOYvI](https://img.youtube.com/vi/eHU-HUOOYvI/maxresdefault.jpg)](https://www.youtube.com/watch?v=eHU-HUOOYvI)
+
+
+
+
 
 ---
 
@@ -322,17 +342,17 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 ---
 
-## R16: Hyperbolic Coordinate Mapping in Aerodynamic Lift Calculations
+## R16: Hyperbolic Coordinate Mapping in Aerodynamic Lift Calculations | [Deliverables](https://payhip.com/b/dQsiH)
 
-Primary Focus: Streamlined, elliptical wing shapes.
+[![YouTube Video 440rXnBqtUA](https://img.youtube.com/vi/440rXnBqtUA/maxresdefault.jpg)](https://www.youtube.com/watch?v=440rXnBqtUA) 
 
-[![YouTube Video 440rXnBqtUA](https://img.youtube.com/vi/440rXnBqtUA/maxresdefault.jpg)](https://www.youtube.com/watch?v=440rXnBqtUA)
+### Podcast: The Mathematical Trick That Unlocked Modern Aerodynamics: How Coordinate Transformations Solved the Bottleneck of Flight | [Deliverables](https://payhip.com/b/dQsiH)
+
+[![YouTube Video 8jLk63KfrOg](https://img.youtube.com/vi/8jLk63KfrOg/maxresdefault.jpg)](https://www.youtube.com/watch?v=8jLk63KfrOg)[Deliverables](https://payhip.com/b/dQsiH)
 
 ---
 
-### Hyperbolic Coordinate Mapping & Airfoil Flow Visualizer
-
-Primary Focus: Custom-configured Joukowsky airfoil.
+### SPA: Hyperbolic Coordinate Mapping & Airfoil Flow Visualizer
 
 [![YouTube Video zvxH57na0Nk](https://img.youtube.com/vi/zvxH57na0Nk/maxresdefault.jpg)](https://www.youtube.com/watch?v=zvxH57na0Nk)
 
@@ -340,15 +360,11 @@ Primary Focus: Custom-configured Joukowsky airfoil.
 
 ## R17: Hyperbolic Coordinate Mapping in Venturi Nozzle Fluid Dynamics
 
-Primary Focus: Model fluid flow through curved internal structures
-
 [![YouTube Video P5TmHduOlfI](https://img.youtube.com/vi/P5TmHduOlfI/maxresdefault.jpg)](https://www.youtube.com/watch?v=P5TmHduOlfI)
 
 ---
 
 ### Realistic Hyperbolic Coordinate Mapping & Mesh Quality Analyzer
-
-Primary Focus: Model fluid dynamics within a coverging-diverging Venturi nozzle.
 
 [![YouTube Video uKIR36TQ5o0](https://img.youtube.com/vi/uKIR36TQ5o0/maxresdefault.jpg)](https://www.youtube.com/watch?v=uKIR36TQ5o0)
 
