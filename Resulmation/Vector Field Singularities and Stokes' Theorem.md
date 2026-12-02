@@ -1,16 +1,10 @@
 # Vector Field Singularities and Stokes' Theorem
 
-## Deliverables
+- [Deliverables](https://payhip.com/b/RpGbc)
 
-https://payhip.com/b/RpGbc
+- [E-Product Hub](https://payhip.com/CDP)
 
-### E-Product Hub
-
-https://payhip.com/CDP
-
-## R1: The Geometry of Spacetime and Lorentz Transformations
-
-Deliverables: https://payhip.com/b/jG8X9
+## R1: The Geometry of Spacetime and Lorentz Transformations | [R1_Deliverables](https://payhip.com/b/jG8X9)
 
 [![YouTube Video vloieBeZXAc](https://img.youtube.com/vi/vloieBeZXAc/maxresdefault.jpg)](https://www.youtube.com/watch?v=vloieBeZXAc)
 
@@ -342,70 +336,70 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 ---
 
-## R16: Hyperbolic Coordinate Mapping in Aerodynamic Lift Calculations | [Deliverables](https://payhip.com/b/dQsiH)
+## R16: Hyperbolic Coordinate Mapping in Aerodynamic Lift Calculations | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video 440rXnBqtUA](https://img.youtube.com/vi/440rXnBqtUA/maxresdefault.jpg)](https://www.youtube.com/watch?v=440rXnBqtUA) 
 
 ---
 
-### Podcast: The Mathematical Trick That Unlocked Modern Aerodynamics: How Coordinate Transformations Solved the Bottleneck of Flight | [Deliverables](https://payhip.com/b/dQsiH)
+### Podcast: The Mathematical Trick That Unlocked Modern Aerodynamics: How Coordinate Transformations Solved the Bottleneck of Flight | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video 8jLk63KfrOg](https://img.youtube.com/vi/8jLk63KfrOg/maxresdefault.jpg)](https://www.youtube.com/watch?v=8jLk63KfrOg)
 
 ---
 
-#### Clip 1: Choosing the Right Grid: From Cartesian Mesh to Spectral Harmonics | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 1: Choosing the Right Grid: From Cartesian Mesh to Spectral Harmonics | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video IEaa-qZz9NI](https://img.youtube.com/vi/IEaa-qZz9NI/maxresdefault.jpg)](https://www.youtube.com/watch?v=IEaa-qZz9NI)
 
-#### Clip 2: Right Coordinates, Zero Wasted Math: From Vortex Rings to Equivariant AI | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 2: Right Coordinates, Zero Wasted Math: From Vortex Rings to Equivariant AI | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video QJAlRz6OOLc](https://img.youtube.com/vi/QJAlRz6OOLc/maxresdefault.jpg)](https://www.youtube.com/watch?v=QJAlRz6OOLc)
 
-#### Clip 3: Physical Space vs. Fourier Spectral Space | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 3: Physical Space vs. Fourier Spectral Space | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video Dbxmqm8hoEo](https://img.youtube.com/vi/Dbxmqm8hoEo/maxresdefault.jpg)](https://www.youtube.com/watch?v=Dbxmqm8hoEo)
 
-#### Clip 4: How 2D Turbulence Simplifies in Spectral Space  | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 4: How 2D Turbulence Simplifies in Spectral Space  | [R16_Deliverables](https://payhip.com/b/dQsiH)
 [![YouTube Video JuMydeoUj_E](https://img.youtube.com/vi/JuMydeoUj_E/maxresdefault.jpg)](https://www.youtube.com/watch?v=JuMydeoUj_E)
 
-#### Clip 5: 2D Spectral Denoising: Why Frequency Filtering Beats Spatial Averaging | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 5: 2D Spectral Denoising: Why Frequency Filtering Beats Spatial Averaging | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video 3h4A3qfToPI](https://img.youtube.com/vi/3h4A3qfToPI/maxresdefault.jpg)](https://www.youtube.com/watch?v=3h4A3qfToPI)
 
-#### Clip 6: How Fourier Neural Operators Predict Fluid Dynamics 10,000× Faster | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 6: How Fourier Neural Operators Predict Fluid Dynamics 10,000× Faster | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video UF8Fl-zkfFA](https://img.youtube.com/vi/UF8Fl-zkfFA/maxresdefault.jpg)](https://www.youtube.com/watch?v=UF8Fl-zkfFA)
 
-#### Clip 7: SE(3) Screw Coordinates vs. Coupled Trigonometry | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 7: SE(3) Screw Coordinates vs. Coupled Trigonometry | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video US-sDN956k4](https://img.youtube.com/vi/US-sDN956k4/maxresdefault.jpg)](https://www.youtube.com/watch?v=US-sDN956k4)
 
-#### Clip 8: Unfolding Walking Dynamics with Koopman Theory | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 8: Unfolding Walking Dynamics with Koopman Theory | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video YdTe1uOlHqs](https://img.youtube.com/vi/YdTe1uOlHqs/maxresdefault.jpg)](https://www.youtube.com/watch?v=YdTe1uOlHqs)
 
-#### Clip 9: SE(3) Geodesic vs. Cartesian Reach | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 9: SE(3) Geodesic vs. Cartesian Reach | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video -ZkJmUaTBmo](https://img.youtube.com/vi/-ZkJmUaTBmo/maxresdefault.jpg)](https://www.youtube.com/watch?v=-ZkJmUaTBmo)
 
-#### Clip 10: Why Protein Folding Needs Internal Geometry | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 10: Why Protein Folding Needs Internal Geometry | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video aDy2BmvjjOY](https://img.youtube.com/vi/aDy2BmvjjOY/maxresdefault.jpg)](https://www.youtube.com/watch?v=aDy2BmvjjOY)
 
-#### Clip 11: Why Proteins Fold Fast And How Symmetry Keeps Forces True | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 11: Why Proteins Fold Fast And How Symmetry Keeps Forces True | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video ingLSnjiqAE](https://img.youtube.com/vi/ingLSnjiqAE/maxresdefault.jpg)](https://www.youtube.com/watch?v=ingLSnjiqAE)
 
-#### Clip 12: Why Coordinate Shifts Unlock Quantum Simulations | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 12: Why Coordinate Shifts Unlock Quantum Simulations | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video Sg2LwEnaBDk](https://img.youtube.com/vi/Sg2LwEnaBDk/maxresdefault.jpg)](https://www.youtube.com/watch?v=Sg2LwEnaBDk)
 
-#### Clip 13: Why Geometry Matters for Spatial Neural Networks | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 13: Why Geometry Matters for Spatial Neural Networks | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video kAM_sNzUhdU](https://img.youtube.com/vi/kAM_sNzUhdU/maxresdefault.jpg)](https://www.youtube.com/watch?v=kAM_sNzUhdU)
 
-#### Clip 14: From Irregular Networks to Emergent Motion | [Deliverables](https://payhip.com/b/dQsiH)
+#### Clip 14: From Irregular Networks to Emergent Motion | [R16_Deliverables](https://payhip.com/b/dQsiH)
 
 [![YouTube Video RnCP7sHZz_k](https://img.youtube.com/vi/RnCP7sHZz_k/maxresdefault.jpg)](https://www.youtube.com/watch?v=RnCP7sHZz_k)
 
