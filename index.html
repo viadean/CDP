@@ -38,17 +38,33 @@
         header { padding: 28px 32px; margin-bottom: 20px; }
         h1 { margin: 0 0 8px; line-height: 1.2; }
         header p { margin: 0; color: var(--muted); }
-        .layout { display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: 20px; align-items: start; }
-        aside { padding: 18px; position: sticky; top: 20px; }
+        .layout { display: grid; grid-template-columns: minmax(260px, 360px) minmax(0, 1fr); gap: 20px; align-items: start; }
+        aside { padding: 18px; position: sticky; top: 20px; max-height: calc(100vh - 40px); overflow-y: auto; }
         aside h2 { margin: 0 0 12px; font-size: 1rem; }
         #fileCount { color: var(--muted); font-weight: 400; }
-        #contentList { display: grid; gap: 8px; }
-        .file-button {
-            width: 100%; padding: 11px 12px; border: 1px solid transparent; border-radius: 10px;
-            background: #f7f8ff; color: var(--text); text-align: left; font: inherit; cursor: pointer;
+        #collectionSearch {
+            width: 100%; margin: 0 0 14px; padding: 10px 12px;
+            border: 1px solid var(--border); border-radius: 10px;
+            color: var(--text); background: #fff; font: inherit;
+        }
+        #collectionSearch:focus { outline: 3px solid rgba(91,108,246,.2); border-color: var(--accent); }
+        #contentList { display: grid; gap: 12px; }
+        .collection-group { padding: 12px; border: 1px solid var(--border); border-radius: 12px; background: #fbfcff; }
+        .collection-title {
+            display: block; width: 100%; padding: 0 0 9px; border: 0;
+            color: var(--text); background: transparent; text-align: left;
+            font: inherit; font-weight: 700; line-height: 1.35; cursor: pointer;
+        }
+        .collection-title:hover, .collection-title.active { color: var(--accent); }
+        .subtitle-list { display: grid; gap: 4px; padding-left: 10px; border-left: 2px solid #e8eaff; }
+        .subtitle-button {
+            width: 100%; padding: 6px 9px; border: 0; border-radius: 7px;
+            color: var(--muted); background: transparent; text-align: left;
+            font: inherit; font-size: .9rem; line-height: 1.4; cursor: pointer;
             overflow-wrap: anywhere;
         }
-        .file-button:hover, .file-button.active { background: #eef0ff; border-color: rgba(91,108,246,.25); }
+        .subtitle-button:hover, .subtitle-button.active { color: var(--accent); background: #eef0ff; }
+        .empty-results { color: var(--muted); font-size: .9rem; }
         main { min-height: 420px; padding: 28px; }
         #status { color: var(--muted); }
         .markdown-content { overflow-wrap: anywhere; }
@@ -62,8 +78,7 @@
             body { padding: 14px; }
             header, main { padding: 20px; }
             .layout { grid-template-columns: 1fr; }
-            aside { position: static; }
-            #contentList { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+            aside { position: static; max-height: none; }
         }
     </style>
 </head>
@@ -76,6 +91,8 @@
         <div class="layout">
             <aside aria-label="Resulmation collections">
                 <h2>Collections <span id="fileCount"></span></h2>
+                <label for="collectionSearch" class="visually-hidden">Search collections and subtitles</label>
+                <input id="collectionSearch" type="search" placeholder="Search collections and subtitles…" autocomplete="off">
                 <nav id="contentList" aria-label="Collection files"></nav>
             </aside>
             <main id="contentDisplay" aria-live="polite">
@@ -89,21 +106,108 @@
         const githubBase = 'https://github.com/viadean/CDP/blob/main/Resulmation/';
         const list = document.getElementById('contentList');
         const display = document.getElementById('contentDisplay');
+        const search = document.getElementById('collectionSearch');
+        const collections = [];
 
-        async function loadCollection(file, button) {
-            document.querySelectorAll('.file-button').forEach(item => item.classList.toggle('active', item === button));
+        function pathFor(file, section) {
+            const parts = ['Resulmation', file.name];
+            if (section) parts.push(section);
+            return '#' + parts.map(encodeURIComponent).join('/');
+        }
+
+        function renderList(query = '') {
+            const normalizedQuery = query.trim().toLocaleLowerCase();
+            list.replaceChildren();
+            let visible = 0;
+            collections.forEach(collection => {
+                const matchingSections = collection.sections.filter(section =>
+                    !normalizedQuery || section.text.toLocaleLowerCase().includes(normalizedQuery) ||
+                    collection.title.toLocaleLowerCase().includes(normalizedQuery) ||
+                    collection.file.name.toLocaleLowerCase().includes(normalizedQuery)
+                );
+                const collectionMatches = !normalizedQuery ||
+                    collection.title.toLocaleLowerCase().includes(normalizedQuery) ||
+                    collection.file.name.toLocaleLowerCase().includes(normalizedQuery);
+                if (!collectionMatches && matchingSections.length === 0) return;
+                visible++;
+
+                const group = document.createElement('section');
+                group.className = 'collection-group';
+                const title = document.createElement('button');
+                title.type = 'button';
+                title.className = 'collection-title';
+                title.textContent = collection.title;
+                title.title = collection.file.path;
+                title.addEventListener('click', () => { location.hash = pathFor(collection.file); });
+                group.appendChild(title);
+
+                if (matchingSections.length) {
+                    const sectionList = document.createElement('div');
+                    sectionList.className = 'subtitle-list';
+                    matchingSections.forEach(section => {
+                        const button = document.createElement('button');
+                        button.type = 'button';
+                        button.className = 'subtitle-button';
+                        button.textContent = section.text;
+                        button.title = `${collection.file.path} › ${section.text}`;
+                        button.addEventListener('click', () => { location.hash = pathFor(collection.file, section.text); });
+                        sectionList.appendChild(button);
+                    });
+                    group.appendChild(sectionList);
+                }
+                list.appendChild(group);
+            });
+            if (!visible) {
+                const empty = document.createElement('p');
+                empty.className = 'empty-results';
+                empty.textContent = 'No matching collections or subtitles.';
+                list.appendChild(empty);
+            }
+        }
+
+        function parseLocation() {
+            try {
+                return location.hash.slice(1).split('/').map(decodeURIComponent);
+            } catch {
+                return [];
+            }
+        }
+
+        async function showCollection(collection, sectionText = '') {
+            document.querySelectorAll('.collection-title, .subtitle-button').forEach(button => button.classList.remove('active'));
             display.innerHTML = '<p id="status">Loading collection…</p>';
             try {
-                const response = await fetch(rawBase + encodeURIComponent(file.name));
-                if (!response.ok) throw new Error(`Request failed: ${response.status}`);
-                const markdown = await response.text();
-                const rendered = DOMPurify.sanitize(marked.parse(markdown));
-                const sourceUrl = githubBase + encodeURIComponent(file.name);
+                const rendered = DOMPurify.sanitize(marked.parse(collection.markdown));
+                const sourceUrl = githubBase + encodeURIComponent(collection.file.name);
                 display.innerHTML = `<article class="markdown-content">${rendered}</article><div class="actions"><a href="${sourceUrl}" target="_blank" rel="noopener noreferrer">View source on GitHub</a></div>`;
-                display.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                const headings = display.querySelectorAll('.markdown-content h2, .markdown-content h3, .markdown-content h4, .markdown-content h5, .markdown-content h6');
+                headings.forEach((heading, index) => {
+                    const section = collection.sections[index];
+                    if (section) heading.id = `section-${index}`;
+                });
+                const activeTitle = [...document.querySelectorAll('.collection-title')].find(button => button.title === collection.file.path);
+                if (activeTitle) activeTitle.classList.add('active');
+                let target = null;
+                if (sectionText) {
+                    const sectionIndex = collection.sections.findIndex(section => section.text === sectionText);
+                    target = sectionIndex >= 0 ? display.querySelector(`#section-${sectionIndex}`) : null;
+                    const activeSection = [...document.querySelectorAll('.subtitle-button')].find(button => button.title === `${collection.file.path} › ${sectionText}`);
+                    if (activeSection) activeSection.classList.add('active');
+                }
+                (target || display).scrollIntoView({ behavior: 'smooth', block: target ? 'start' : 'nearest' });
             } catch (error) {
-                console.error('Unable to load collection:', error);
-                display.innerHTML = '<p role="alert">Unable to load this collection. Please try again or open it directly on GitHub.</p>';
+                console.error('Unable to render collection:', error);
+                display.innerHTML = '<p role="alert">Unable to display this collection. Please try again or open it directly on GitHub.</p>';
+            }
+        }
+
+        async function applyLocation(useDefault = false) {
+            const parts = parseLocation();
+            const collection = collections.find(item => item.file.name === parts[1]);
+            if (collection) {
+                await showCollection(collection, parts.slice(2).join('/'));
+            } else if (useDefault && collections.length) {
+                location.hash = pathFor(collections[0].file);
             }
         }
 
@@ -116,26 +220,30 @@
                     .filter(entry => entry.type === 'file' && entry.name.toLowerCase().endsWith('.md'))
                     .sort((a, b) => a.name.localeCompare(b.name));
                 document.getElementById('fileCount').textContent = `(${files.length})`;
-                if (files.length === 0) {
+                if (!files.length) {
                     display.innerHTML = '<p>No Markdown files were found in Resulmation.</p>';
                     return;
                 }
-                files.forEach((file, index) => {
-                    const button = document.createElement('button');
-                    button.type = 'button';
-                    button.className = 'file-button';
-                    button.textContent = file.name.replace(/\.md$/i, '');
-                    button.setAttribute('aria-label', `Open ${file.name}`);
-                    button.addEventListener('click', () => loadCollection(file, button));
-                    list.appendChild(button);
-                    if (index === 0) loadCollection(file, button);
-                });
+                await Promise.all(files.map(async file => {
+                    const response = await fetch(rawBase + encodeURIComponent(file.name));
+                    if (!response.ok) throw new Error(`Unable to load ${file.name}: ${response.status}`);
+                    const markdown = await response.text();
+                    const headings = marked.lexer(markdown).filter(token => token.type === 'heading');
+                    const mainTitle = headings.find(token => token.depth === 1)?.text || file.name.replace(/\.md$/i, '');
+                    const sections = headings.filter(token => token.depth >= 2).map(token => ({ text: token.text.replace(/\\(.)/g, '$1') }));
+                    collections.push({ file, markdown, title: mainTitle, sections });
+                }));
+                collections.sort((a, b) => a.file.name.localeCompare(b.file.name));
+                renderList();
+                await applyLocation(true);
             } catch (error) {
                 console.error('Unable to list Resulmation files:', error);
-                display.innerHTML = '<p role="alert">Unable to load the Resulmation file list. You can <a href="https://github.com/viadean/CDP/tree/main/Resulmation">browse the folder on GitHub</a> instead.</p>';
+                display.innerHTML = '<p role="alert">Unable to load the Resulmation collections. You can <a href="https://github.com/viadean/CDP/tree/main/Resulmation">browse the folder on GitHub</a>.</p>';
             }
         }
 
+        search.addEventListener('input', () => renderList(search.value));
+        window.addEventListener('hashchange', () => applyLocation());
         init();
     </script>
 </body>
