@@ -171,12 +171,17 @@
                     toggle.setAttribute('aria-label', `${isExpanded ? 'Collapse' : 'Expand'} ${collection.title} sections`);
                     toggle.textContent = isExpanded ? '−' : '+';
                     toggle.addEventListener('click', () => {
-                        if (collapsedCollections.has(collection.file.path)) {
-                            collapsedCollections.delete(collection.file.path);
-                        } else {
+                        const shouldCollapse = !collapsedCollections.has(collection.file.path);
+                        if (shouldCollapse) {
                             collapsedCollections.add(collection.file.path);
+                        } else {
+                            collapsedCollections.delete(collection.file.path);
                         }
-                        renderList(search.value);
+
+                        sectionList.hidden = shouldCollapse;
+                        toggle.setAttribute('aria-expanded', String(!shouldCollapse));
+                        toggle.setAttribute('aria-label', `${shouldCollapse ? 'Expand' : 'Collapse'} ${collection.title} sections`);
+                        toggle.textContent = shouldCollapse ? '+' : '−';
                     });
                     heading.appendChild(toggle);
 
