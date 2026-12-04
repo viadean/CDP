@@ -277,6 +277,7 @@
                     collections.push({ file, markdown, title: mainTitle, sections });
                 }));
                 collections.sort((a, b) => a.file.name.localeCompare(b.file.name));
+                collections.forEach(collection => collapsedCollections.add(collection.file.path));
                 renderList();
                 await applyLocation(true);
             } catch (error) {
