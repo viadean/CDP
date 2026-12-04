@@ -1,8 +1,7 @@
 # Vector Field Singularities and Stokes' Theorem
 
-- [Deliverables](https://payhip.com/b/RpGbc)
+- [Deliverables](https://payhip.com/b/RpGbc)  | [E-Product Hub](https://payhip.com/CDP)
 
-- [E-Product Hub](https://payhip.com/CDP)
 
 ## R1: The Geometry of Spacetime and Lorentz Transformations | [R1_Deliverables](https://payhip.com/b/jG8X9)
 
@@ -412,13 +411,33 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 ---
 
-## R17: Hyperbolic Coordinate Mapping in Venturi Nozzle Fluid Dynamics
+## R17: Hyperbolic Coordinate Mapping in Venturi Nozzle Fluid Dynamics | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video P5TmHduOlfI](https://img.youtube.com/vi/P5TmHduOlfI/maxresdefault.jpg)](https://www.youtube.com/watch?v=P5TmHduOlfI)
 
+### Podcast: Why Square Grids Fail Rocket Science: The Elegant Math Behind Venturi Nozzles and Shock Diamonds | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video MucsvA1C0eY](https://img.youtube.com/vi/MucsvA1C0eY/maxresdefault.jpg)](https://www.youtube.com/watch?v=MucsvA1C0eY)
+
+#### Clip 1: 3D Voronoi & Johnson-Mehl Grain Evolution From Seed Nucleation to JMAK Kinetics | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video M3h-GT6djo0](https://img.youtube.com/vi/M3h-GT6djo0/maxresdefault.jpg)](https://www.youtube.com/watch?v=M3h-GT6djo0)
+
+#### Clip 2: When a Soap Film Refuses to Stretch Any Further | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video 8D_878eCSP8](https://img.youtube.com/vi/8D_878eCSP8/maxresdefault.jpg)](https://www.youtube.com/watch?v=8D_878eCSP8)
+
+#### Clip 3: Minimal Surfaces & Symmetry Breaking | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video jJjJ9UNYEc4](https://img.youtube.com/vi/jJjJ9UNYEc4/maxresdefault.jpg)](https://www.youtube.com/watch?v=jJjJ9UNYEc4)
+
+#### Clip 4: How Surface Tension Shapes, Stretches, and Breaks Liquid Bridges | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video Wlx-4-iMa98](https://img.youtube.com/vi/Wlx-4-iMa98/maxresdefault.jpg)](https://www.youtube.com/watch?v=Wlx-4-iMa98)
+
 ---
 
-### Realistic Hyperbolic Coordinate Mapping & Mesh Quality Analyzer
+### SPA: Realistic Hyperbolic Coordinate Mapping & Mesh Quality Analyzer
 
 [![YouTube Video uKIR36TQ5o0](https://img.youtube.com/vi/uKIR36TQ5o0/maxresdefault.jpg)](https://www.youtube.com/watch?v=uKIR36TQ5o0)
 
