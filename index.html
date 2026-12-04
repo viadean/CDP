@@ -50,13 +50,24 @@
         #collectionSearch:focus { outline: 3px solid rgba(91,108,246,.2); border-color: var(--accent); }
         #contentList { display: grid; gap: 12px; }
         .collection-group { padding: 12px; border: 1px solid var(--border); border-radius: 12px; background: #fbfcff; }
+        .collection-heading { display: flex; align-items: flex-start; gap: 8px; }
         .collection-title {
-            display: block; width: 100%; padding: 0 0 9px; border: 0;
+            flex: 1; min-width: 0; padding: 0 0 9px; border: 0;
             color: var(--text); background: transparent; text-align: left;
             font: inherit; font-weight: 700; line-height: 1.35; cursor: pointer;
+            overflow-wrap: anywhere;
         }
         .collection-title:hover, .collection-title.active { color: var(--accent); }
+        .collection-toggle {
+            display: grid; place-items: center; flex: 0 0 28px; width: 28px; height: 28px;
+            margin: -4px -4px 0 0; padding: 0; border: 0; border-radius: 7px;
+            color: var(--muted); background: transparent; font: inherit; font-size: 1.2rem;
+            line-height: 1; cursor: pointer;
+        }
+        .collection-toggle:hover { color: var(--accent); background: #eef0ff; }
+        .collection-toggle:focus-visible, .collection-title:focus-visible { outline: 3px solid rgba(91,108,246,.3); outline-offset: 2px; }
         .subtitle-list { display: grid; gap: 4px; padding-left: 10px; border-left: 2px solid #e8eaff; }
+        .subtitle-list[hidden] { display: none; }
         .subtitle-button {
             width: 100%; padding: 6px 9px; border: 0; border-radius: 7px;
             color: var(--muted); background: transparent; text-align: left;
@@ -108,6 +119,7 @@
         const display = document.getElementById('contentDisplay');
         const search = document.getElementById('collectionSearch');
         const collections = [];
+        const collapsedCollections = new Set();
 
         function pathFor(file, section) {
             const parts = ['Resulmation', file.name];
@@ -119,7 +131,7 @@
             const normalizedQuery = query.trim().toLocaleLowerCase();
             list.replaceChildren();
             let visible = 0;
-            collections.forEach(collection => {
+            collections.forEach((collection, index) => {
                 const matchingSections = collection.sections.filter(section =>
                     !normalizedQuery || section.text.toLocaleLowerCase().includes(normalizedQuery) ||
                     collection.title.toLocaleLowerCase().includes(normalizedQuery) ||
@@ -133,17 +145,46 @@
 
                 const group = document.createElement('section');
                 group.className = 'collection-group';
+                const heading = document.createElement('div');
+                heading.className = 'collection-heading';
                 const title = document.createElement('button');
                 title.type = 'button';
                 title.className = 'collection-title';
                 title.textContent = collection.title;
                 title.title = collection.file.path;
                 title.addEventListener('click', () => { location.hash = pathFor(collection.file); });
-                group.appendChild(title);
+                heading.appendChild(title);
 
                 if (matchingSections.length) {
                     const sectionList = document.createElement('div');
+                    const sectionListId = `collection-sections-${index}`;
+                    const isExpanded = !collapsedCollections.has(collection.file.path);
+                    sectionList.id = sectionListId;
                     sectionList.className = 'subtitle-list';
+                    sectionList.hidden = !isExpanded;
+
+                    const toggle = document.createElement('button');
+                    toggle.type = 'button';
+                    toggle.className = 'collection-toggle';
+                    toggle.setAttribute('aria-controls', sectionListId);
+                    toggle.setAttribute('aria-expanded', String(isExpanded));
+                    toggle.setAttribute('aria-label', `${isExpanded ? 'Collapse' : 'Expand'} ${collection.title} sections`);
+                    toggle.textContent = isExpanded ? '−' : '+';
+                    toggle.addEventListener('click', () => {
+                        const shouldCollapse = !collapsedCollections.has(collection.file.path);
+                        if (shouldCollapse) {
+                            collapsedCollections.add(collection.file.path);
+                        } else {
+                            collapsedCollections.delete(collection.file.path);
+                        }
+
+                        sectionList.hidden = shouldCollapse;
+                        toggle.setAttribute('aria-expanded', String(!shouldCollapse));
+                        toggle.setAttribute('aria-label', `${shouldCollapse ? 'Expand' : 'Collapse'} ${collection.title} sections`);
+                        toggle.textContent = shouldCollapse ? '+' : '−';
+                    });
+                    heading.appendChild(toggle);
+
                     matchingSections.forEach(section => {
                         const button = document.createElement('button');
                         button.type = 'button';
@@ -153,7 +194,9 @@
                         button.addEventListener('click', () => { location.hash = pathFor(collection.file, section.text); });
                         sectionList.appendChild(button);
                     });
-                    group.appendChild(sectionList);
+                    group.append(heading, sectionList);
+                } else {
+                    group.appendChild(heading);
                 }
                 list.appendChild(group);
             });
