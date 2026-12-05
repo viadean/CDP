@@ -435,6 +435,14 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 [![YouTube Video Wlx-4-iMa98](https://img.youtube.com/vi/Wlx-4-iMa98/maxresdefault.jpg)](https://www.youtube.com/watch?v=Wlx-4-iMa98)
 
+#### Clip 5: Surface Tension in Motion | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video CyJit1UtJnQ](https://img.youtube.com/vi/CyJit1UtJnQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=CyJit1UtJnQ)
+
+#### Clip 6: Droplets in Motion—Three Ways Surface Tension Rules | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video Yoz4h9JwKig](https://img.youtube.com/vi/Yoz4h9JwKig/maxresdefault.jpg)](https://www.youtube.com/watch?v=Yoz4h9JwKig)
+
 ---
 
 ### SPA: Realistic Hyperbolic Coordinate Mapping & Mesh Quality Analyzer
