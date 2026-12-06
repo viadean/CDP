@@ -443,6 +443,26 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 [![YouTube Video Yoz4h9JwKig](https://img.youtube.com/vi/Yoz4h9JwKig/maxresdefault.jpg)](https://www.youtube.com/watch?v=Yoz4h9JwKig)
 
+#### Clip 7: How Droplets Dry & Leave Stains | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video CPXcQPK-8SQ](https://img.youtube.com/vi/CPXcQPK-8SQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=CPXcQPK-8SQ)
+
+#### Clip 8.1: Three Weber Regimes From Gentle Dome to Crown Splash | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video J5FjUCKnXMc](https://img.youtube.com/vi/J5FjUCKnXMc/maxresdefault.jpg)](https://www.youtube.com/watch?v=J5FjUCKnXMc)
+
+#### Clip 8.2: Self-Organizing RBM (Rayleigh–Bénard–Marangoni) Hexagons | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video w-pxyuImtK4](https://img.youtube.com/vi/w-pxyuImtK4/maxresdefault.jpg)](https://www.youtube.com/watch?v=w-pxyuImtK4)
+
+#### Clip 9.1: Clip 9.1: Symmetry Breaking in Fluid Convection | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video TqDQQET_XdE](https://img.youtube.com/vi/TqDQQET_XdE/maxresdefault.jpg)](https://www.youtube.com/watch?v=TqDQQET_XdE)
+
+#### Clip 9.2: Dry vs. Wet: Why Angled Droplets Splash One Way | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video yBUbuksVsHM](https://img.youtube.com/vi/yBUbuksVsHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=yBUbuksVsHM)
+
 ---
 
 ### SPA: Realistic Hyperbolic Coordinate Mapping & Mesh Quality Analyzer
