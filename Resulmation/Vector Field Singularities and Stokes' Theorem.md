@@ -463,6 +463,26 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 [![YouTube Video yBUbuksVsHM](https://img.youtube.com/vi/yBUbuksVsHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=yBUbuksVsHM)
 
+#### Clip 10.1: Pancake Bounce Breaking the Droplet Contact-Time Limit | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video LXOaXR1_1UQ](https://img.youtube.com/vi/LXOaXR1_1UQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=LXOaXR1_1UQ)
+
+#### Clip 10.2: Gray-Scott Turing Morphogenesis | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video cxzPF0wACUs](https://img.youtube.com/vi/cxzPF0wACUs/maxresdefault.jpg)](https://www.youtube.com/watch?v=cxzPF0wACUs)
+
+#### Clip 10.3: Floating & Climbing on Vapor: Leidenfrost Physics | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video B72ofiwa0M8](https://img.youtube.com/vi/B72ofiwa0M8/maxresdefault.jpg)](https://www.youtube.com/watch?v=B72ofiwa0M8)
+
+#### Clip 11.1: Leidenfrost Chimney-Bubble Instability | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video HdG5Gq-XKcU](https://img.youtube.com/vi/HdG5Gq-XKcU/maxresdefault.jpg)](https://www.youtube.com/watch?v=HdG5Gq-XKcU)
+
+#### Clip 11.2: Why Heated Droplets Swim Toward the Cold | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video izscshJg0Xk](https://img.youtube.com/vi/izscshJg0Xk/maxresdefault.jpg)](https://www.youtube.com/watch?v=izscshJg0Xk)
+
 ---
 
 ### SPA: Realistic Hyperbolic Coordinate Mapping & Mesh Quality Analyzer
