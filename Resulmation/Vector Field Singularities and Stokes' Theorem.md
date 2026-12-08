@@ -483,6 +483,10 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 [![YouTube Video izscshJg0Xk](https://img.youtube.com/vi/izscshJg0Xk/maxresdefault.jpg)](https://www.youtube.com/watch?v=izscshJg0Xk)
 
+#### Clip 12: Buoyancy vs. Shear: Rayleigh-Taylor & Kelvin-Helmholtz Instabilities | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video 7xIgWD6aEd4](https://img.youtube.com/vi/7xIgWD6aEd4/maxresdefault.jpg)](https://www.youtube.com/watch?v=7xIgWD6aEd4)
+
 ---
 
 ### SPA: Realistic Hyperbolic Coordinate Mapping & Mesh Quality Analyzer
