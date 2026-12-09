@@ -487,6 +487,18 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 [![YouTube Video 7xIgWD6aEd4](https://img.youtube.com/vi/7xIgWD6aEd4/maxresdefault.jpg)](https://www.youtube.com/watch?v=7xIgWD6aEd4)
 
+#### Clip 13.1: Salt Fingering: Fast Heat, Slow Salt | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video 3MfN20HkYCs](https://img.youtube.com/vi/3MfN20HkYCs/maxresdefault.jpg)](https://www.youtube.com/watch?v=3MfN20HkYCs)
+
+#### Clip 13.2: Carving a Thermohaline Staircase | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video jdHrYIWQxaY](https://img.youtube.com/vi/jdHrYIWQxaY/maxresdefault.jpg)](https://www.youtube.com/watch?v=jdHrYIWQxaY)
+
+#### Clip 13.3: Lock-Exchange Gravity Currents: Buoyancy, Billows & Front Speed | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video kaCHxG1w7PY](https://img.youtube.com/vi/kaCHxG1w7PY/maxresdefault.jpg)](https://www.youtube.com/watch?v=kaCHxG1w7PY)
+
 ---
 
 ### SPA: Realistic Hyperbolic Coordinate Mapping & Mesh Quality Analyzer
