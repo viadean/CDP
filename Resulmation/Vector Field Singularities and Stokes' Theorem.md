@@ -499,6 +499,22 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 [![YouTube Video kaCHxG1w7PY](https://img.youtube.com/vi/kaCHxG1w7PY/maxresdefault.jpg)](https://www.youtube.com/watch?v=kaCHxG1w7PY)
 
+#### Clip 14.1: Gravity on a Slope: Downslope vs. Flat-Floor Currents | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video L2qg5SmPKys](https://img.youtube.com/vi/L2qg5SmPKys/maxresdefault.jpg)](https://www.youtube.com/watch?v=L2qg5SmPKys)
+
+#### Clip 14.2: When Fast Meets Slow: Undular Bores vs. Breaking Hydraulic Jumps | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video I1UrO_b1efU](https://img.youtube.com/vi/I1UrO_b1efU/maxresdefault.jpg)](https://www.youtube.com/watch?v=I1UrO_b1efU)
+
+#### Clip 14.3: Gravity Currents Over a Bottom Sill | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video StOkU25tCtM](https://img.youtube.com/vi/StOkU25tCtM/maxresdefault.jpg)](https://www.youtube.com/watch?v=StOkU25tCtM)
+
+#### Clip 15: Why Dam-Break Bores Double Against a Wall | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video znl19QsiIn8](https://img.youtube.com/vi/znl19QsiIn8/maxresdefault.jpg)](https://www.youtube.com/watch?v=znl19QsiIn8)
+
 ---
 
 ### SPA: Realistic Hyperbolic Coordinate Mapping & Mesh Quality Analyzer
