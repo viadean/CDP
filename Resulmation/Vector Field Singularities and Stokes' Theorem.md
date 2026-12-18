@@ -419,101 +419,151 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 [![YouTube Video MucsvA1C0eY](https://img.youtube.com/vi/MucsvA1C0eY/maxresdefault.jpg)](https://www.youtube.com/watch?v=MucsvA1C0eY)
 
-#### Clip 1: 3D Voronoi & Johnson-Mehl Grain Evolution From Seed Nucleation to JMAK Kinetics | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 1: 3D Voronoi & Johnson-Mehl Grain Evolution From Seed Nucleation to JMAK Kinetics | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video M3h-GT6djo0](https://img.youtube.com/vi/M3h-GT6djo0/maxresdefault.jpg)](https://www.youtube.com/watch?v=M3h-GT6djo0)
 
-#### Clip 2: When a Soap Film Refuses to Stretch Any Further | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 2: When a Soap Film Refuses to Stretch Any Further | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video 8D_878eCSP8](https://img.youtube.com/vi/8D_878eCSP8/maxresdefault.jpg)](https://www.youtube.com/watch?v=8D_878eCSP8)
 
-#### Clip 3: Minimal Surfaces & Symmetry Breaking | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 3: Minimal Surfaces & Symmetry Breaking | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video jJjJ9UNYEc4](https://img.youtube.com/vi/jJjJ9UNYEc4/maxresdefault.jpg)](https://www.youtube.com/watch?v=jJjJ9UNYEc4)
 
-#### Clip 4: How Surface Tension Shapes, Stretches, and Breaks Liquid Bridges | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 4: How Surface Tension Shapes, Stretches, and Breaks Liquid Bridges | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video Wlx-4-iMa98](https://img.youtube.com/vi/Wlx-4-iMa98/maxresdefault.jpg)](https://www.youtube.com/watch?v=Wlx-4-iMa98)
 
-#### Clip 5: Surface Tension in Motion | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 5: Surface Tension in Motion | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video CyJit1UtJnQ](https://img.youtube.com/vi/CyJit1UtJnQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=CyJit1UtJnQ)
 
-#### Clip 6: Droplets in Motion—Three Ways Surface Tension Rules | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 6: Droplets in Motion—Three Ways Surface Tension Rules | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video Yoz4h9JwKig](https://img.youtube.com/vi/Yoz4h9JwKig/maxresdefault.jpg)](https://www.youtube.com/watch?v=Yoz4h9JwKig)
 
-#### Clip 7: How Droplets Dry & Leave Stains | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 7: How Droplets Dry & Leave Stains | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video CPXcQPK-8SQ](https://img.youtube.com/vi/CPXcQPK-8SQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=CPXcQPK-8SQ)
 
-#### Clip 8.1: Three Weber Regimes From Gentle Dome to Crown Splash | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 8.1: Three Weber Regimes From Gentle Dome to Crown Splash | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video J5FjUCKnXMc](https://img.youtube.com/vi/J5FjUCKnXMc/maxresdefault.jpg)](https://www.youtube.com/watch?v=J5FjUCKnXMc)
 
-#### Clip 8.2: Self-Organizing RBM (Rayleigh–Bénard–Marangoni) Hexagons | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 8.2: Self-Organizing RBM (Rayleigh–Bénard–Marangoni) Hexagons | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video w-pxyuImtK4](https://img.youtube.com/vi/w-pxyuImtK4/maxresdefault.jpg)](https://www.youtube.com/watch?v=w-pxyuImtK4)
 
-#### Clip 9.1: Clip 9.1: Symmetry Breaking in Fluid Convection | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 9.1: Clip 9.1: Symmetry Breaking in Fluid Convection | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video TqDQQET_XdE](https://img.youtube.com/vi/TqDQQET_XdE/maxresdefault.jpg)](https://www.youtube.com/watch?v=TqDQQET_XdE)
 
-#### Clip 9.2: Dry vs. Wet: Why Angled Droplets Splash One Way | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 9.2: Dry vs. Wet: Why Angled Droplets Splash One Way | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video yBUbuksVsHM](https://img.youtube.com/vi/yBUbuksVsHM/maxresdefault.jpg)](https://www.youtube.com/watch?v=yBUbuksVsHM)
 
-#### Clip 10.1: Pancake Bounce Breaking the Droplet Contact-Time Limit | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 10.1: Pancake Bounce Breaking the Droplet Contact-Time Limit | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video LXOaXR1_1UQ](https://img.youtube.com/vi/LXOaXR1_1UQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=LXOaXR1_1UQ)
 
-#### Clip 10.2: Gray-Scott Turing Morphogenesis | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 10.2: Gray-Scott Turing Morphogenesis | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video cxzPF0wACUs](https://img.youtube.com/vi/cxzPF0wACUs/maxresdefault.jpg)](https://www.youtube.com/watch?v=cxzPF0wACUs)
 
-#### Clip 10.3: Floating & Climbing on Vapor: Leidenfrost Physics | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 10.3: Floating & Climbing on Vapor: Leidenfrost Physics | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video B72ofiwa0M8](https://img.youtube.com/vi/B72ofiwa0M8/maxresdefault.jpg)](https://www.youtube.com/watch?v=B72ofiwa0M8)
 
-#### Clip 11.1: Leidenfrost Chimney-Bubble Instability | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 11.1: Leidenfrost Chimney-Bubble Instability | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video HdG5Gq-XKcU](https://img.youtube.com/vi/HdG5Gq-XKcU/maxresdefault.jpg)](https://www.youtube.com/watch?v=HdG5Gq-XKcU)
 
-#### Clip 11.2: Why Heated Droplets Swim Toward the Cold | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 11.2: Why Heated Droplets Swim Toward the Cold | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video izscshJg0Xk](https://img.youtube.com/vi/izscshJg0Xk/maxresdefault.jpg)](https://www.youtube.com/watch?v=izscshJg0Xk)
 
-#### Clip 12: Buoyancy vs. Shear: Rayleigh-Taylor & Kelvin-Helmholtz Instabilities | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 12: Buoyancy vs. Shear: Rayleigh-Taylor & Kelvin-Helmholtz Instabilities | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video 7xIgWD6aEd4](https://img.youtube.com/vi/7xIgWD6aEd4/maxresdefault.jpg)](https://www.youtube.com/watch?v=7xIgWD6aEd4)
 
-#### Clip 13.1: Salt Fingering: Fast Heat, Slow Salt | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 13.1: Salt Fingering: Fast Heat, Slow Salt | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video 3MfN20HkYCs](https://img.youtube.com/vi/3MfN20HkYCs/maxresdefault.jpg)](https://www.youtube.com/watch?v=3MfN20HkYCs)
 
-#### Clip 13.2: Carving a Thermohaline Staircase | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 13.2: Carving a Thermohaline Staircase | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video jdHrYIWQxaY](https://img.youtube.com/vi/jdHrYIWQxaY/maxresdefault.jpg)](https://www.youtube.com/watch?v=jdHrYIWQxaY)
 
-#### Clip 13.3: Lock-Exchange Gravity Currents: Buoyancy, Billows & Front Speed | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 13.3: Lock-Exchange Gravity Currents: Buoyancy, Billows & Front Speed | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video kaCHxG1w7PY](https://img.youtube.com/vi/kaCHxG1w7PY/maxresdefault.jpg)](https://www.youtube.com/watch?v=kaCHxG1w7PY)
 
-#### Clip 14.1: Gravity on a Slope: Downslope vs. Flat-Floor Currents | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 14.1: Gravity on a Slope: Downslope vs. Flat-Floor Currents | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video L2qg5SmPKys](https://img.youtube.com/vi/L2qg5SmPKys/maxresdefault.jpg)](https://www.youtube.com/watch?v=L2qg5SmPKys)
 
-#### Clip 14.2: When Fast Meets Slow: Undular Bores vs. Breaking Hydraulic Jumps | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 14.2: When Fast Meets Slow: Undular Bores vs. Breaking Hydraulic Jumps | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video I1UrO_b1efU](https://img.youtube.com/vi/I1UrO_b1efU/maxresdefault.jpg)](https://www.youtube.com/watch?v=I1UrO_b1efU)
 
-#### Clip 14.3: Gravity Currents Over a Bottom Sill | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 14.3: Gravity Currents Over a Bottom Sill | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video StOkU25tCtM](https://img.youtube.com/vi/StOkU25tCtM/maxresdefault.jpg)](https://www.youtube.com/watch?v=StOkU25tCtM)
 
-#### Clip 15: Why Dam-Break Bores Double Against a Wall | [R17_Deliverables](https://payhip.com/b/bWqg3)
+#### R17_Clip 15: Why Dam-Break Bores Double Against a Wall | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video znl19QsiIn8](https://img.youtube.com/vi/znl19QsiIn8/maxresdefault.jpg)](https://www.youtube.com/watch?v=znl19QsiIn8)
+
+#### R17_Clip 16: What Happens When a Solitary Wave Hits a Solid Wall | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video 6LaxSYsB8FE](https://img.youtube.com/vi/6LaxSYsB8FE/maxresdefault.jpg)](https://www.youtube.com/watch?v=6LaxSYsB8FE)
+
+#### R17_Clip 17.1: Cylindrical Solitary Wave Ring & Corner Focusing in a Square Basin | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video jZoRboYPcqc](https://img.youtube.com/vi/jZoRboYPcqc/maxresdefault.jpg)](https://www.youtube.com/watch?v=jZoRboYPcqc)
+
+#### R17_Clip 17.2: The Soliton Dip: When Two Waves Overtake Instead of Add | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video 4ZiiGbDmTrY](https://img.youtube.com/vi/4ZiiGbDmTrY/maxresdefault.jpg)](https://www.youtube.com/watch?v=4ZiiGbDmTrY)
+
+#### R17_Clip 17.3: Solitary Wave Mach Reflection | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video 4jTNScgwFL0](https://img.youtube.com/vi/4jTNScgwFL0/maxresdefault.jpg)](https://www.youtube.com/watch?v=4jTNScgwFL0)
+
+#### R17_Clip 17.4: Nonlinear Sloshing & Seiche Resonance | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video xkmGE5p4kQE](https://img.youtube.com/vi/xkmGE5p4kQE/maxresdefault.jpg)](https://www.youtube.com/watch?v=xkmGE5p4kQE)
+
+#### R17_Clip 17.5: Faraday Parametric Instability | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video DSP38osfKxc](https://img.youtube.com/vi/DSP38osfKxc/maxresdefault.jpg)](https://www.youtube.com/watch?v=DSP38osfKxc)
+
+#### R17_Clip 17.6: When Shear Beats Buoyancy | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video s5rcGQKY_UU](https://img.youtube.com/vi/s5rcGQKY_UU/maxresdefault.jpg)](https://www.youtube.com/watch?v=s5rcGQKY_UU)
+
+#### R17_Clip 18: Rayleigh–Taylor Instability: Boussinesq vs. Non-Boussinesq | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video F4sd9rKd330](https://img.youtube.com/vi/F4sd9rKd330/maxresdefault.jpg)](https://www.youtube.com/watch?v=F4sd9rKd330)
+
+#### R17_Clip 19: Von Kármán Vortex Street | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video wi8mzmKx_iw](https://img.youtube.com/vi/wi8mzmKx_iw/maxresdefault.jpg)](https://www.youtube.com/watch?v=wi8mzmKx_iw)
+
+#### R17_Clip 20.1: Beyond Circular Flow: Taylor Vortex Eruption | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video 6QJ0FFVYjoA](https://img.youtube.com/vi/6QJ0FFVYjoA/maxresdefault.jpg)](https://www.youtube.com/watch?v=6QJ0FFVYjoA)
+
+#### R17_Clip 20.2: 3D Rayleigh–Bénard Hexagonal Convection | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video RjvlwhjfCrs](https://img.youtube.com/vi/RjvlwhjfCrs/maxresdefault.jpg)](https://www.youtube.com/watch?v=RjvlwhjfCrs)
+
+#### R17_Clip 20.3: High-Rayleigh Turbulent Convection vs. Rigid-Plate Drag | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video e7GwFkcp7CE](https://img.youtube.com/vi/e7GwFkcp7CE/maxresdefault.jpg)](https://www.youtube.com/watch?v=e7GwFkcp7CE)
+
+
 
 ---
 
