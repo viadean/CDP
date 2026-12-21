@@ -563,7 +563,49 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 [![YouTube Video e7GwFkcp7CE](https://img.youtube.com/vi/e7GwFkcp7CE/maxresdefault.jpg)](https://www.youtube.com/watch?v=e7GwFkcp7CE)
 
+#### R17_Clip 21.1: 3D Lid-Driven Cubic Cavity Flow | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
+[![YouTube Video 7jmgsf9wOLc](https://img.youtube.com/vi/7jmgsf9wOLc/maxresdefault.jpg)](https://www.youtube.com/watch?v=7jmgsf9wOLc)
+
+#### R17_Clip 21.2: 3D Buoyant Smoke Plume & Turbulent Stem | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video y0Xe6kyu2Fk](https://img.youtube.com/vi/y0Xe6kyu2Fk/maxresdefault.jpg)](https://www.youtube.com/watch?v=y0Xe6kyu2Fk)
+
+#### R17_Clip 21.3: Why 3D Lock-Exchange Gravity Currents Are Harder to Model Than They Look | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video m316vv6djIM](https://img.youtube.com/vi/m316vv6djIM/maxresdefault.jpg)](https://www.youtube.com/watch?v=m316vv6djIM)
+
+#### R17_Clip 22.1: 3D Compressible Acoustic Blast Wave in a Room | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video -uLLhAehtRo](https://img.youtube.com/vi/-uLLhAehtRo/maxresdefault.jpg)](https://www.youtube.com/watch?v=-uLLhAehtRo)
+
+#### R17_Clip 22.2: Vortex Ring Leapfrogging | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video wmyZXdVuMsM](https://img.youtube.com/vi/wmyZXdVuMsM/maxresdefault.jpg)](https://www.youtube.com/watch?v=wmyZXdVuMsM)
+
+#### R17_Clip 22.3: Oblique 3D Vortex Ring Collision & Reconnection | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video NPGGcNuDz8g](https://img.youtube.com/vi/NPGGcNuDz8g/maxresdefault.jpg)](https://www.youtube.com/watch?v=NPGGcNuDz8g)
+
+#### R17_Clip 23.1: 3D Kelvin–Helmholtz Roll-Up & Rib Vortices | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video PzXle2Uo2jg](https://img.youtube.com/vi/PzXle2Uo2jg/maxresdefault.jpg)](https://www.youtube.com/watch?v=PzXle2Uo2jg)
+
+#### R17_Clip 23.2: 3D Taylor–Green Vortex Decay | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video 6ekZze7jTS8](https://img.youtube.com/vi/6ekZze7jTS8/maxresdefault.jpg)](https://www.youtube.com/watch?v=6ekZze7jTS8)
+
+#### R17_Clip 23.3: Why a Liquid Jet Snaps Into Droplets | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video nt7sPIT6Yf4](https://img.youtube.com/vi/nt7sPIT6Yf4/maxresdefault.jpg)](https://www.youtube.com/watch?v=nt7sPIT6Yf4)
+
+#### R17_Clip 24.1: 3D Shock–Bubble Inversion | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video _bs7YiQACKk](https://img.youtube.com/vi/_bs7YiQACKk/maxresdefault.jpg)](https://www.youtube.com/watch?v=_bs7YiQACKk)
+
+#### R17_Clip 24.2: 3D Rayleigh–Taylor Fingering Instability | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video nkrbXqOaAZY](https://img.youtube.com/vi/nkrbXqOaAZY/maxresdefault.jpg)](https://www.youtube.com/watch?v=nkrbXqOaAZY)
 
 ---
 
