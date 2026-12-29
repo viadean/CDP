@@ -4,10 +4,6 @@
 
 ---
 
-[toc]
-
----
-
 ### R17_Clip 24.1: 3D Shock–Bubble Inversion | [R17_Deliverables](https://payhip.com/b/bWqg3) | [S24_Deliverables](https://payhip.com/b/rEeQO)
 
 [![YouTube Video _bs7YiQACKk](https://img.youtube.com/vi/_bs7YiQACKk/maxresdefault.jpg)](https://www.youtube.com/watch?v=_bs7YiQACKk)

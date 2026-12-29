@@ -4,10 +4,6 @@
 
 ---
 
-[toc]
-
----
-
 ## R1: The Geometry of Spacetime and Lorentz Transformations | [R1_Deliverables](https://payhip.com/b/jG8X9)
 
 [![YouTube Video vloieBeZXAc](https://img.youtube.com/vi/vloieBeZXAc/maxresdefault.jpg)](https://www.youtube.com/watch?v=vloieBeZXAc)
