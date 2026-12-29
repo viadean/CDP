@@ -1,7 +1,6 @@
 # 3D Fluid Dynamics Series: Vortex Topology, Shock Waves, and Interfacial Instabilities
 
-- [Deliverables](https://payhip.com/b/rEeQO)
-- [E-Product Hub](https://payhip.com/CDP)
+- [Deliverables](https://payhip.com/b/rEeQO) | [E-Product Hub](https://payhip.com/CDP)
 
 ---
 
