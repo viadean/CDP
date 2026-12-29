@@ -1,0 +1,42 @@
+# 3D Fluid Dynamics Series: Vortex Topology, Shock Waves, and Interfacial Instabilities
+
+- [Deliverables](https://payhip.com/b/rEeQO)
+- [E-Product Hub](https://payhip.com/CDP)
+
+---
+
+[toc]
+
+---
+
+### R17_Clip 24.1: 3D Shock–Bubble Inversion | [R17_Deliverables](https://payhip.com/b/bWqg3) | [S24_Deliverables](https://payhip.com/b/rEeQO)
+
+[![YouTube Video _bs7YiQACKk](https://img.youtube.com/vi/_bs7YiQACKk/maxresdefault.jpg)](https://www.youtube.com/watch?v=_bs7YiQACKk)
+
+### R17_Clip 24.2: 3D Rayleigh–Taylor Fingering Instability | [R17_Deliverables](https://payhip.com/b/bWqg3) | [S24_Deliverables](https://payhip.com/b/rEeQO)
+
+[![YouTube Video nkrbXqOaAZY](https://img.youtube.com/vi/nkrbXqOaAZY/maxresdefault.jpg)](https://www.youtube.com/watch?v=nkrbXqOaAZY)
+
+### R17_Clip 26.3: How 24 Hours of Drift Proved Neptune Existed | [R17_Deliverables](https://payhip.com/b/bWqg3) | [S24_Deliverables](https://payhip.com/b/rEeQO)
+
+[![YouTube Video gcmWD9iiI-c](https://img.youtube.com/vi/gcmWD9iiI-c/maxresdefault.jpg)](https://www.youtube.com/watch?v=gcmWD9iiI-c)
+
+## 5 Mind-Bending Secrets of Fluid Dynamics (That Challenge How We See the Physical World) | [S24_Deliverables](https://payhip.com/b/rEeQO)
+
+[![YouTube Video tVtmBqIMUpk](https://img.youtube.com/vi/tVtmBqIMUpk/maxresdefault.jpg)](https://www.youtube.com/watch?v=tVtmBqIMUpk)
+
+### Clip 1: Dissipative vs. Conservative Chaos | [S24_Deliverables](https://payhip.com/b/rEeQO)
+
+[![YouTube Video dEzr2w4KRq4](https://img.youtube.com/vi/dEzr2w4KRq4/maxresdefault.jpg)](https://www.youtube.com/watch?v=dEzr2w4KRq4)
+
+### Clip 2.1: Why Chaos Folds Instead of Exploding | [S24_Deliverables](https://payhip.com/b/rEeQO)
+
+[![YouTube Video CTrKoFdM6wA](https://img.youtube.com/vi/CTrKoFdM6wA/maxresdefault.jpg)](https://www.youtube.com/watch?v=CTrKoFdM6wA)
+
+### Clip 2.2: Three Strange Attractors & Poincaré Slices | [S24_Deliverables](https://payhip.com/b/rEeQO)
+
+[![YouTube Video x90nm7wbpoo](https://img.youtube.com/vi/x90nm7wbpoo/maxresdefault.jpg)](https://www.youtube.com/watch?v=x90nm7wbpoo)
+
+### Clip 3: Why the Hénon Attractor Isn't a Smooth Surface | [S24_Deliverables](https://payhip.com/b/rEeQO)
+
+[![YouTube Video xq_w48gxFyg](https://img.youtube.com/vi/xq_w48gxFyg/maxresdefault.jpg)](https://www.youtube.com/watch?v=xq_w48gxFyg)

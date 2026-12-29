@@ -599,6 +599,8 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 
 [![YouTube Video nt7sPIT6Yf4](https://img.youtube.com/vi/nt7sPIT6Yf4/maxresdefault.jpg)](https://www.youtube.com/watch?v=nt7sPIT6Yf4)
 
+---
+
 #### R17_Clip 24.1: 3D Shock–Bubble Inversion | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video _bs7YiQACKk](https://img.youtube.com/vi/_bs7YiQACKk/maxresdefault.jpg)](https://www.youtube.com/watch?v=_bs7YiQACKk)
@@ -606,6 +608,10 @@ Primary Focus: Models quasi-static electromagnetic fringing fields
 #### R17_Clip 24.2: 3D Rayleigh–Taylor Fingering Instability | [R17_Deliverables](https://payhip.com/b/bWqg3)
 
 [![YouTube Video nkrbXqOaAZY](https://img.youtube.com/vi/nkrbXqOaAZY/maxresdefault.jpg)](https://www.youtube.com/watch?v=nkrbXqOaAZY)
+
+#### R17_Clip 26.3: How 24 Hours of Drift Proved Neptune Existed | [R17_Deliverables](https://payhip.com/b/bWqg3)
+
+[![YouTube Video gcmWD9iiI-c](https://img.youtube.com/vi/gcmWD9iiI-c/maxresdefault.jpg)](https://www.youtube.com/watch?v=gcmWD9iiI-c)
 
 ---
 
