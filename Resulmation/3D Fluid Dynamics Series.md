@@ -35,3 +35,12 @@
 ### Clip 3: Why the Hénon Attractor Isn't a Smooth Surface | [S24_Deliverables](https://payhip.com/b/rEeQO)
 
 [![YouTube Video xq_w48gxFyg](https://img.youtube.com/vi/xq_w48gxFyg/maxresdefault.jpg)](https://www.youtube.com/watch?v=xq_w48gxFyg)
+
+### Clip 4.1: Bounded Unpredictability in the Lorenz System | [S24_Deliverables](https://payhip.com/b/rEeQO)
+
+[![YouTube Video bxkyg8EX6Lc](https://img.youtube.com/vi/bxkyg8EX6Lc/maxresdefault.jpg)](https://www.youtube.com/watch?v=bxkyg8EX6Lc)
+
+### Clip 4.2: Chaos_Folding and Hidden Order in the Logistic Map | [S24_Deliverables](https://payhip.com/b/rEeQO)
+
+[![YouTube Video FHihaMl5y-U](https://img.youtube.com/vi/FHihaMl5y-U/maxresdefault.jpg)](https://www.youtube.com/watch?v=FHihaMl5y-U)
+
