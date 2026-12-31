@@ -36,55 +36,55 @@
 
 ### Clip 1: Dissipative vs. Conservative Chaos
 
-[S24_Deliverables](https://payhip.com/b/rEeQO)
+[S24_Deliverables](https://payhip.com/b/rEeQO) | https://youtu.be/dEzr2w4KRq4
 
 [![YouTube Video dEzr2w4KRq4](https://img.youtube.com/vi/dEzr2w4KRq4/maxresdefault.jpg)](https://www.youtube.com/watch?v=dEzr2w4KRq4)
 
 ### Clip 2.1: Why Chaos Folds Instead of Exploding
 
-[S24_Deliverables](https://payhip.com/b/rEeQO)
+[S24_Deliverables](https://payhip.com/b/rEeQO) | https://youtu.be/CTrKoFdM6wA
 
 [![YouTube Video CTrKoFdM6wA](https://img.youtube.com/vi/CTrKoFdM6wA/maxresdefault.jpg)](https://www.youtube.com/watch?v=CTrKoFdM6wA)
 
 ### Clip 2.2: Three Strange Attractors & Poincaré Slices
 
-[S24_Deliverables](https://payhip.com/b/rEeQO)
+[S24_Deliverables](https://payhip.com/b/rEeQO) | https://youtu.be/x90nm7wbpoo
 
 [![YouTube Video x90nm7wbpoo](https://img.youtube.com/vi/x90nm7wbpoo/maxresdefault.jpg)](https://www.youtube.com/watch?v=x90nm7wbpoo)
 
 ### Clip 3: Why the Hénon Attractor Isn't a Smooth Surface
 
-[S24_Deliverables](https://payhip.com/b/rEeQO)
+[S24_Deliverables](https://payhip.com/b/rEeQO) | https://youtu.be/xq_w48gxFyg
 
 [![YouTube Video xq_w48gxFyg](https://img.youtube.com/vi/xq_w48gxFyg/maxresdefault.jpg)](https://www.youtube.com/watch?v=xq_w48gxFyg)
 
 ### Clip 4.1: Bounded Unpredictability in the Lorenz System
 
-[S24_Deliverables](https://payhip.com/b/rEeQO)
+[S24_Deliverables ](https://payhip.com/b/rEeQO)| https://youtu.be/bxkyg8EX6Lc
 
 [![YouTube Video bxkyg8EX6Lc](https://img.youtube.com/vi/bxkyg8EX6Lc/maxresdefault.jpg)](https://www.youtube.com/watch?v=bxkyg8EX6Lc)
 
 ### Clip 4.2: Chaos_Folding and Hidden Order in the Logistic Map
 
-[S24_Deliverables](https://payhip.com/b/rEeQO)
+[S24_Deliverables](https://payhip.com/b/rEeQO) | https://youtu.be/FHihaMl5y-U
 
 [![YouTube Video FHihaMl5y-U](https://img.youtube.com/vi/FHihaMl5y-U/maxresdefault.jpg)](https://www.youtube.com/watch?v=FHihaMl5y-U)
 
 ### Clip 4.3: Forced Duffing Oscillator & Phase Symmetry
 
-[S24_Deliverables](https://payhip.com/b/rEeQO)
+[S24_Deliverables ](https://payhip.com/b/rEeQO)| https://youtu.be/vi6KYm5ImGc
 
 [![YouTube Video vi6KYm5ImGc](https://img.youtube.com/vi/vi6KYm5ImGc/maxresdefault.jpg)](https://www.youtube.com/watch?v=vi6KYm5ImGc)
 
 ### Clip 5.1: Area Preservation & Phase-Space Neighborhoods (Chirikov–Taylor Map)
 
-[S24_Deliverables](https://payhip.com/b/rEeQO)
+[S24_Deliverables](https://payhip.com/b/rEeQO) | https://youtu.be/7DKN086hE_8
 
 [![YouTube Video 7DKN086hE_8](https://img.youtube.com/vi/7DKN086hE_8/maxresdefault.jpg)](https://www.youtube.com/watch?v=7DKN086hE_8)
 
 ### Clip 5.2: Leaky Cantori & Shearless Barriers
 
-[S24_Deliverables](https://payhip.com/b/rEeQO)
+[S24_Deliverables ](https://payhip.com/b/rEeQO)| https://youtu.be/eWnpYWwrUh8
 
 [![YouTube Video eWnpYWwrUh8](https://img.youtube.com/vi/eWnpYWwrUh8/maxresdefault.jpg)](https://www.youtube.com/watch?v=eWnpYWwrUh8)
 
