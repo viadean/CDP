@@ -105,3 +105,9 @@
 [S24_Deliverables ](https://payhip.com/b/rEeQO) | https://youtu.be/oSTUYxcuO-s
 
 [![YouTube Video oSTUYxcuO-s](https://img.youtube.com/vi/oSTUYxcuO-s/maxresdefault.jpg)](https://www.youtube.com/watch?v=oSTUYxcuO-s)
+
+### Clip 5.6: Cantori & Turnstile Bottlenecks in Fluid Mixing
+
+[S24_Deliverables ](https://payhip.com/b/rEeQO) | https://youtu.be/zjg5tFM_nlU
+
+[![YouTube Video zjg5tFM_nlU](https://img.youtube.com/vi/zjg5tFM_nlU/maxresdefault.jpg)](https://www.youtube.com/watch?v=zjg5tFM_nlU)
