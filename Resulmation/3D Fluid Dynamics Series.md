@@ -88,3 +88,20 @@
 
 [![YouTube Video eWnpYWwrUh8](https://img.youtube.com/vi/eWnpYWwrUh8/maxresdefault.jpg)](https://www.youtube.com/watch?v=eWnpYWwrUh8)
 
+### Clip 5.3: Broken KAM Tori & Cantori
+
+[S24_Deliverables ](https://payhip.com/b/rEeQO) | https://youtu.be/2yIXc8Xw_K4
+
+[![YouTube Video 2yIXc8Xw_K4](https://img.youtube.com/vi/2yIXc8Xw_K4/maxresdefault.jpg)](https://www.youtube.com/watch?v=2yIXc8Xw_K4)
+
+### Clip 5.4: Cantori & Leaky Magnetic Confinement
+
+[S24_Deliverables ](https://payhip.com/b/rEeQO) | https://youtu.be/kjOB5QXEAu8
+
+[![YouTube Video kjOB5QXEAu8](https://img.youtube.com/vi/kjOB5QXEAu8/maxresdefault.jpg)](https://www.youtube.com/watch?v=kjOB5QXEAu8)
+
+### Clip 5.5: Golden-Mean Cantori & Anomalous Diffusion
+
+[S24_Deliverables ](https://payhip.com/b/rEeQO) | https://youtu.be/oSTUYxcuO-s
+
+[![YouTube Video oSTUYxcuO-s](https://img.youtube.com/vi/oSTUYxcuO-s/maxresdefault.jpg)](https://www.youtube.com/watch?v=oSTUYxcuO-s)
